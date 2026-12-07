@@ -1,0 +1,8 @@
+{
+  "state": "training",
+  "epoch": 1,
+  "step": 300,
+  "steps": 809,
+  "loss": 1.068394124507904,
+  "elapsed_seconds": 639.1062958240509
+}

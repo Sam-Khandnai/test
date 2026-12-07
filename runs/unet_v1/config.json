@@ -1,0 +1,14 @@
+{
+  "epochs": 100,
+  "size": 256,
+  "batch": 4,
+  "threads": 4,
+  "resume": true,
+  "audit_only": false,
+  "device": "cpu",
+  "torch": "2.11.0+cpu",
+  "base": 16,
+  "threshold": 0.5,
+  "loss": "BCE + soft Dice",
+  "normalization": "grayscale / 255, aspect-preserving zero padding"
+}
